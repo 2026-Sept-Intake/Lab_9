@@ -1,0 +1,47 @@
+#include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+
+int match_icase(const char *product, const char *search);
+
+int main ()
+{
+	char products[5][50] = {
+	    "Camera",
+	    "Camp Stove",
+	    "Candle",
+	    "Laptop",
+	    "Mobile"
+	};
+	char search[50];
+	int found = 0;
+
+	printf("Enter product to search: ");
+	scanf("%49s", search);
+	printf("Products found: ");
+
+	for (int i = 0; i < 5; i++) {
+	if (match_icase(products[i], search)) {
+		if (found) printf(", ");
+		printf("%s", products[i]);
+		found = 1;
+	     }
+         }
+	   
+         if (!found)
+	   printf("No products found");
+           printf("\n");
+	   return 0;
+	}
+        int match_icase(const char *product, const char *search) {
+		for (int i = 0; product[i]; i++) {
+                int j = 0;
+                while (search[j] && tolower((unsigned char)product[i + j]) == tolower((unsigned char)search[j])) j++;
+                if (!search[j]) return 1;
+	}
+        return 0;
+}
+
+
+
+
