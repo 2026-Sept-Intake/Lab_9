@@ -21,9 +21,10 @@ int main()
     {
         if (strstr(products[i], search) != NULL)
         {
-            printf("%s\n", products[i]);
+             printf("%s\n", products[i]);
         }
     }
 
     return 0;
 }
+
