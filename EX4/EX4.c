@@ -3,9 +3,9 @@
 
 int main()
 {
-    char email[200] = "Hello,";
-    char body[] = "Your order has been shipped.";
-    char closing[] = "Regards, XYZ Company";
+     char email[200] = "Hello,";
+     char body[] = "Your order has been shipped.";
+     char closing[] = "Regards, XYZ Company";
 
     strcat(email, " ");
 
@@ -19,3 +19,4 @@ int main()
 
     return 0;
 }
+
