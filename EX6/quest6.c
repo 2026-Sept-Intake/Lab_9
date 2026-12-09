@@ -17,7 +17,7 @@ int main(void)
 
         if(fgets(input_name, sizeof(input_name), stdin) == NULL)
         {
-            return 1;
+            return 1; //
         }
 
         if(strchr(input_name, '\n') == NULL)

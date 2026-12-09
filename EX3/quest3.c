@@ -20,7 +20,7 @@ int main(void)
 
     printf("Products found: ");
 
-    for(i = 0; i < 3; i++)
+    for(i = 0; i < 3; i++)//
     {
         strcpy(temp, products[i]);
 

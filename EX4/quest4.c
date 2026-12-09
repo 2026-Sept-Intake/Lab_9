@@ -18,7 +18,7 @@ int main(void)
     fgets(closing, sizeof(closing), stdin);
 
     greeting[strcspn(greeting, "\n")] = '\0';
-    body[strcspn(body, "\n")] = '\0';
+    body[strcspn(body, "\n")] = '\0'; //
     closing[strcspn(closing, "\n")] = '\0';
 
     strcat(email, greeting);

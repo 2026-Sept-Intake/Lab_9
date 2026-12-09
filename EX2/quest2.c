@@ -4,7 +4,7 @@
 int main(void)
 {
     char receipt[100];
-    char order_id[20];
+    char order_id[20]; //
     int i, start, length = 0;
 
     printf("Enter the receipt: ");

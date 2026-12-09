@@ -38,8 +38,7 @@ int main(void)
         j++;
     }
 
-    if(strlen(input + j) >= sizeof(account_number)
-       || input[j] == '\0')
+    if(strlen(input + j) >= sizeof(account_number) || input[j] == '\0') //
     {
         printf("Invalid account number.\n");
         return 1;
