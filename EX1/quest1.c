@@ -4,7 +4,7 @@
 
 int main(void)
 {
-    char first[10], last[10];
+    char first[10], last[10]; //
     char input[100];
     int i, count;
 
